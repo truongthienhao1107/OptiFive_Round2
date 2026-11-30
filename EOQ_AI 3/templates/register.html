@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký - AI Economics</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+</head>
+<body>
+
+<div class="auth-container">
+    <div class="auth-card">
+
+        <h1>AI ECONOMICS</h1>
+        <p class="subtitle">Dự báo nhu cầu và tối ưu tồn kho EOQ</p>
+
+        <h2>Đăng ký tài khoản</h2>
+
+        <div class="auth-tabs">
+            <button type="button" class="tab active" id="emailTab">Email</button>
+            <button type="button" class="tab" id="phoneTab">Điện thoại</button>
+        </div>
+
+        <!-- Đăng ký bằng Email -->
+        <form id="registerForm">
+            <label>Họ và tên</label>
+            <input type="text" id="fullname" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Mật khẩu</label>
+            <input type="password" id="password" minlength="6" required>
+
+            <label>Xác nhận mật khẩu</label>
+            <input type="password" id="confirmPassword" required>
+
+            <button type="submit" class="primary-btn">Đăng ký</button>
+        </form>
+
+        <!-- Đăng ký bằng Số điện thoại -->
+        <form id="phoneForm" hidden>
+            <label>Họ và tên</label>
+            <input type="text" id="phoneFullname">
+
+            <label>Số điện thoại</label>
+            <input type="tel" id="phoneNumber" placeholder="09xxxxxxxx">
+
+            <button type="button" id="sendOTP" class="primary-btn">
+                Gửi mã OTP
+            </button>
+
+            <div id="otpSection" hidden>
+                <label>Mã xác thực OTP</label>
+                <input type="text" id="otpCode" placeholder="Nhập mã OTP 6 số"
+                       inputmode="numeric" maxlength="6">
+
+                <button type="button" id="verifyOTP" class="primary-btn">
+                    Xác nhận &amp; đăng ký
+                </button>
+            </div>
+
+            <div id="recaptcha-container"></div>
+        </form>
+
+        <p id="message"></p>
+
+        <p class="register-link">
+            Đã có tài khoản? <a href="/">Đăng nhập</a>
+        </p>
+
+    </div>
+</div>
+
+<script type="module"
+        src="{{ url_for('static', filename='js/register.js') }}">
+</script>
+
+</body>
+</html>

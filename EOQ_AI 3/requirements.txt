@@ -1,0 +1,9 @@
+
+pandas
+numpy
+scikit-learn
+openpyxl
+flask
+gunicorn
+google-genai
+joblib

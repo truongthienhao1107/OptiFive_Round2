@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #172f43;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-container {
+    width: 100%;
+    padding: 20px;
+}
+
+.auth-card {
+    background: white;
+    max-width: 430px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #124e55;
+    text-align: center;
+    font-size: 25px;
+}
+
+h2 {
+    text-align: center;
+    color: #1e293b;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #096963;
+    box-shadow: 0 0 0 3px rgba(9,105,99,0.10);
+}
+
+button {
+    cursor: pointer;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    background: #096963;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.primary-btn:hover {
+    background: #124e55;
+}
+
+.auth-tabs {
+    display: flex;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.tab {
+    flex: 1;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f1f5f9;
+}
+
+.tab.active {
+    color: white;
+    background: #096963;
+    border-color: #096963;
+    font-weight: bold;
+}
+
+.forgot {
+    text-align: right;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+a {
+    color: #096963;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #124e55;
+    text-decoration: underline;
+}
+
+.divider {
+    text-align: center;
+    color: #94a3b8;
+    margin: 22px 0;
+    font-size: 12px;
+}
+
+.google-btn {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.google-btn:hover {
+    background: #f0fdfa;
+    border-color: #096963;
+}
+
+#message {
+    text-align: center;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+[hidden] {
+    display: none !important;
+}
